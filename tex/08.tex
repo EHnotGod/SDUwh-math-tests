@@ -29,17 +29,19 @@ A.\ $#1$ & B.\ $#2$ & C.\ $#3$ & D.\ $#4$
 \q{5.}从 $N(\theta,4)$ 中抽取容量为 $n$ 的简单随机样本。要使 $[\bar X-1,\bar X+1]$ 的置信度至少为 $1-\alpha$，$n$ 至少为\blank（用标准正态分位数表示）。
 \newpage
 \subt{三、计算与证明}
-\q{1.}设 $X_1,\ldots,X_n$ 是来自均匀分布 $U(\theta,a\theta)$ 的简单随机样本，其中 $a>1$ 为已知常数，$\theta>0$ 未知，$n\ge2$。记
+\q{1.}设 $X_1,\ldots,X_n$ 是来自均匀分布 $U(0,a\theta)$ 的简单随机样本，其中 $a>1$ 为已知常数，$\theta>0$ 未知，$n\ge2$。总体的概率密度为
 \[
-X_{(1)}=\min_{1\le i\le n}X_i,\qquad X_{(n)}=\max_{1\le i\le n}X_i.
+ f(x;\theta)=\begin{cases}
+ \dfrac{1}{a\theta},&0\le x\le a\theta,\\[4pt]
+ 0,&\text{其他}.
+ \end{cases}
 \]
-取总体密度在区间 $[\theta,a\theta]$ 的两个端点处与区间内部相同。
 \par\medskip
-（1）求 $\theta$ 的极大似然估计量，判断其是否无偏。若有偏，将其乘以常数修正为无偏估计量 $\hat\theta_1$。
+（1）求 $\theta$ 的极大似然估计量，判断其是否无偏。若有偏，将其修正为无偏估计量。
 \par\medskip
-（2）证明 $(X_{(1)},X_{(n)})$ 是 $\theta$ 的充分统计量，并判断其是否完备。
+（2）求 $\theta$ 的一个完备充分统计量，并求 $a(\theta+1)$ 的一致最小方差无偏估计量 $\hat\theta_2$。
 \par\medskip
-（3）令 $\hat\theta_2=a(\hat\theta_1+1)$。判断 $\hat\theta_2$ 是否为 $a(\theta+1)$ 的一致最小方差无偏估计量，并说明理由。能否直接用通常的克拉美–罗下界判定其有效性？
+（3）能否直接用通常的克拉美–罗下界判定 $\hat\theta_2$ 的有效性？说明理由。
 \vspace{9mm}
 \q{2.}设 $X_1,\ldots,X_m$ 与 $Y_1,\ldots,Y_n$ 为两组相互独立的简单随机样本，分别来自速率参数为 $\lambda_1$ 和 $\lambda_2$ 的指数分布。记
 \[
