@@ -20,7 +20,7 @@
 - 大二数分第三题参考 [圆盘包含于椭圆的判定](https://math.stackexchange.com/questions/2641562/check-if-a-circle-is-within-an-ellipse)，按草图补定轴向。第四题取两立体公共部分。
 - 概率论一（4）根据 [概率加法公式](https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability) 将疑似 1/5 的两个交集概率改为 1/8。一（5）采用速率参数。二（1）采用 [Buffon 短针模型](https://www.randomservices.org/random/buffon/Buffon.html)。二（4）对照 [和与商的独立性练习](https://math.stackexchange.com/questions/1580618/show-that-xy-and-x-y-are-independent) 补入原变量独立的条件。
 
-- 大一数分第一题（5）按二阶导数辨读。解几一（2）和第三题数字为回忆值，第六题按 10x 辨读，第八题补入定点位于直线上的讨论。
+- 大一数分第一题（5）按二阶导数辨读。解几一（2）和第三题数字为回忆值，第六题首项经校订为 $2x$。
 - 概率论一（2）补入独立性。二（5）照片中的右端对应尾概率，卷面已改为区间概率公式。
 
 ## 编译
