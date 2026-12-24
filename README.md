@@ -1,16 +1,14 @@
 # SDUwh math tests
 
-[阅读九页试题合集](SDUwh%20math%20tests.pdf) · [查看手写原图](originals/) · [文件名与 SHA-256 对照](originals/manifest.txt)
+五份试题分别排版。题目根据手写照片整理，部分条件及数值为补拟，未核实原卷。校勘说明附在下方。原图未经重新编码，见[文件名与 SHA-256 对照](originals/manifest.txt)。
 
-山东大学（威海）五科手写回忆题整理，供复习与校对。未找到可验证的原卷。PDF 中的「补拟」标出关键假设、存疑数据和新增练习。原图未经重新编码。照片中大二数分标注 2025 年初，概率论标注 2024 年底至 2025 年初，其余日期待核。
-
-|课程|PDF 页码|原图|源码|
+|课程|试卷|原图|源码|
 |---|---|---|---|
-|大一上-数学分析|2|[照片](originals/01-大一上-数学分析.jpg)|[TeX](tex/01.tex)|
-|大一上-高等代数|3–4|[照片](originals/02-大一上-高等代数.jpg)|[TeX](tex/02.tex)|
-|大一上-解析几何|5–6|[照片](originals/03-大一上-解析几何.jpg)|[TeX](tex/03.tex)|
-|大二上-数学分析|7|[照片](originals/04-大二上-数学分析.jpg)|[TeX](tex/04.tex)|
-|大二上-概率论|8–9|[照片](originals/05-大二上-概率论.jpg)|[TeX](tex/05.tex)|
+|大一上-数学分析|[PDF](pdf/大一上-数学分析.pdf)|[照片](originals/01-大一上-数学分析.jpg)|[TeX](tex/01.tex)|
+|大一上-高等代数|[PDF](pdf/大一上-高等代数.pdf)|[照片](originals/02-大一上-高等代数.jpg)|[TeX](tex/02.tex)|
+|大一上-解析几何|[PDF](pdf/大一上-解析几何.pdf)|[照片](originals/03-大一上-解析几何.jpg)|[TeX](tex/03.tex)|
+|大二上-数学分析|[PDF](pdf/大二上-数学分析.pdf)|[照片](originals/04-大二上-数学分析.jpg)|[TeX](tex/04.tex)|
+|大二上-概率论|[PDF](pdf/大二上-概率论.pdf)|[照片](originals/05-大二上-概率论.jpg)|[TeX](tex/05.tex)|
 
 ## 校勘与近似题参考
 
@@ -22,6 +20,9 @@
 - 大二数分第三题参考 [圆盘包含于椭圆的判定](https://math.stackexchange.com/questions/2641562/check-if-a-circle-is-within-an-ellipse)，按草图补定轴向。第四题取两立体公共部分。
 - 概率论一（4）根据 [概率加法公式](https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability) 将疑似 1/5 的两个交集概率改为 1/8。一（5）采用速率参数。二（1）采用 [Buffon 短针模型](https://www.randomservices.org/random/buffon/Buffon.html)。二（4）对照 [和与商的独立性练习](https://math.stackexchange.com/questions/1580618/show-that-xy-and-x-y-are-independent) 补入原变量独立的条件。
 
+- 大一数分第一题（5）按二阶导数辨读。解几一（2）和第三题数字为回忆值，第六题按 10x 辨读，第八题补入定点位于直线上的讨论。
+- 概率论一（2）补入独立性。二（5）照片中的右端对应尾概率，卷面已改为区间概率公式。
+
 ## 编译
 
-使用带 xeCJK、Fandol、amsmath、amssymb、geometry、xcolor、TikZ、fancyhdr 和 hyperref 的 XeLaTeX 环境。Windows 下在项目根目录运行 `./build.ps1`，两次编译后更新根目录 PDF。其他平台可连续运行两次 `xelatex -halt-on-error main.tex`，得到 main.pdf。
+在项目根目录用 PowerShell 运行 ./build.ps1，生成 pdf/ 下的五份独立试卷。单独编译可运行 xelatex -output-directory=build tex/01.tex（需先建立 build 目录）。使用带 xeCJK、Fandol、amsmath、amssymb、geometry 和 TikZ 的 XeLaTeX 环境。公共排版设置在 tex/preamble.tex。

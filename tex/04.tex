@@ -1,42 +1,44 @@
-\sheet{06}{大二上}{数学分析}
-\q{1}{交换积分次序}设 $f$ 在积分区域上连续，交换下列二次积分的积分次序。
+\input{tex/preamble}
+\begin{document}
+\paper{大二上\quad 数学分析}
+\q{1.}设 $f$ 在积分区域上连续，交换下列二次积分的积分次序。
 \[
 \int_1^e\left[\int_{\ln x}^1 f(x,y)\dd y\right]\dd x.
 \]
-\q{2}{含参积分求导}设 $\displaystyle I(x)=\int_x^{x^2}\arctan(2xy)\dd y$，求 $I'(x)$。
+\q{2.}设 $\displaystyle I(x)=\int_x^{x^2}\arctan(2xy)\dd y$，求 $I'(x)$。
 \par\medskip
 \begin{minipage}[c]{.64\linewidth}
-\q{3}{椭圆面积的最小值}\fix 设椭圆
+\q{3.}设椭圆
 \[
 \frac{x^2}{a^2}+\frac{y^2}{b^2}=1,\qquad a\ge b>0
 \]
 所围闭区域包含圆盘 $(x+1)^2+y^2\le1$。求椭圆面积的最小值及此时的半轴长。
-\note{依草图补定椭圆中心、轴向并允许相切。}
 \end{minipage}\hfill
 \begin{minipage}[c]{.34\linewidth}
 \centering
 \begin{tikzpicture}[scale=.94]
-\draw[sea,thick,fill=sea!5] (0,0) ellipse (2.37 and 1.4);
-\draw[rust,thick,fill=rust!9] (-1,0) circle (1);
+\draw[thick] (0,0) ellipse (2.37 and 1.4);
+\draw[thick] (-1,0) circle (1);
 \draw[->] (-2.65,0)--(2.7,0) node[below]{$x$};
 \draw[->] (0,-1.58)--(0,1.75) node[right]{$y$};
 \fill (-1,0) circle(1.4pt) node[below]{$-1$};
-\draw[rust] (-1,0)--(-1,1) node[midway,right]{$1$};
+\draw[thin] (-1,0)--(-1,1) node[midway,right]{$1$};
 \node[below right] at (0,0){$O$};
 \end{tikzpicture}
 \end{minipage}
-\q{4}{立体体积}\fix 求同时位于下列椭球面和圆柱面内部的立体体积。
+\q{4.}求同时位于下列椭球面和圆柱面内部的立体体积。
 \[
 \frac{x^2}{4}+\frac{y^2}{4}+\frac{z^2}{9}=1,\qquad x^2-2x+y^2=0.
 \]
-\q{5}{曲面流量}求向量场 $\mathbf V=(x^2,y^2,z^2)$ 穿过抛物面 $z=x^2+y^2$ 上 $1\le z\le2$ 部分的通量，法向取向下。
-\q{6}{含参反常积分}求实变量 $x$ 的函数
+\q{5.}求向量场 $\mathbf V=(x^2,y^2,z^2)$ 穿过抛物面 $z=x^2+y^2$ 上 $1\le z\le2$ 部分的通量，法向取向下。
+\q{6.}求实变量 $x$ 的函数
 \[
 I(x)=\int_0^{+\infty} e^{-t^2}\sin(tx)\dd t.
 \]
-\q{7}{计算积分}求 $\displaystyle I=\int_0^{+\infty}\frac{x^{3/2}}{(x^2+1)^2}\dd x$。
-\q{8}{周期函数的积分极限}设 $f$ 在 $[a,b]$ 上连续，$g$ 是以 $T>0$ 为周期的函数，且在 $[0,T]$ 上黎曼可积。证明
+\q{7.}求 $\displaystyle I=\int_0^{+\infty}\frac{x^{3/2}}{(x^2+1)^2}\dd x$。
+\q{8.}设 $f$ 在 $[a,b]$ 上连续，$g$ 是以 $T>0$ 为周期的函数，且在 $[0,T]$ 上黎曼可积。证明
 \[
 \lim_{n\to\infty}\int_a^b f(x)g(nx)\dd x
 =\frac1T\left(\int_0^Tg(x)\dd x\right)\left(\int_a^bf(x)\dd x\right).
 \]
+\end{document}

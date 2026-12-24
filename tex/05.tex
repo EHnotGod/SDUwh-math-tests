@@ -1,24 +1,25 @@
-\sheet{07}{大二上}{概率论}
+\input{tex/preamble}
+\begin{document}
+\paper{大二上\quad 概率论}
 \subt{一、 选择与填空}
-\q{1}{事件运算}事件 $(A\cup B)\cap(\overline A\cup\overline B)$ 表示（\qquad）。
+\q{1.}事件 $(A\cup B)\cap(\overline A\cup\overline B)$ 表示（\qquad）。
 \par
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
 A.\ $A,B$ 同时发生 & B.\ $A,B$ 中恰有一个发生\\
 C.\ $A,B$ 均不发生 & D.\ $A,B$ 不同时发生
 \end{tabular*}
 \vspace{4mm}
-\q{2}{正态分布}\fix 设 $X\sim N(-1,1)$，$Y\sim N(3,1)$，且 $X,Y$ 相互独立。下列等式中正确的是（\qquad）。
+\q{2.}设 $X\sim N(-1,1)$，$Y\sim N(3,1)$，且 $X,Y$ 相互独立。下列等式中正确的是（\qquad）。
 \[
 \begin{array}{ll}
 \text{A.}\ P(X+Y\le1)=\tfrac12 &\qquad \text{B.}\ P(X+Y\le2)=\tfrac12\\[4pt]
 \text{C.}\ P(X-Y\le0)=\tfrac12 &\qquad \text{D.}\ P(X-Y\le3)=\tfrac12
 \end{array}
 \]
-\note{仅给定边缘分布无法确定和的分布，故补入独立性。}
 \vspace{3mm}
-\q{3}{分布函数}若 $F(x)=2A+3B\arctan x$，$x\in\mathbb R$，是某随机变量的分布函数，则 $A=$\enspace\underline{\hspace{18mm}}，$B=$\enspace\underline{\hspace{18mm}}。
+\q{3.}若 $F(x)=2A+3B\arctan x$，$x\in\mathbb R$，是某随机变量的分布函数，则 $A=$\enspace\underline{\hspace{18mm}}，$B=$\enspace\underline{\hspace{18mm}}。
 \vspace{4mm}
-\q{4}{容斥公式}\fix 设事件 $A,B,C$ 满足
+\q{4.}设事件 $A,B,C$ 满足
 \[
  P(A)=P(B)=P(C)=\tfrac14,\qquad P(A\cap B)=0,
 \]
@@ -26,19 +27,18 @@ C.\ $A,B$ 均不发生 & D.\ $A,B$ 不同时发生
  P(A\cap C)=P(B\cap C)=\tfrac18.
 \]
 则 $P(\overline A\cap\overline B\cap\overline C)=$\enspace\underline{\hspace{32mm}}。
-\note{照片末项疑为 $\tfrac15$。由于两个交集的公共部分概率为零，二者概率之和至多为 $P(C)=\tfrac14$。故改用可行值 $\tfrac18$，原分母待核。}
 \vspace{4mm}
-\q{5}{数学期望}\fix 设 $X_1,X_2,X_3$ 均服从速率参数为 $\tfrac12$ 的指数分布，即密度在 $x>0$ 时为 $\tfrac12e^{-x/2}$，其余处为零。求
+\q{5.}设 $X_1,X_2,X_3$ 均服从速率参数为 $\tfrac12$ 的指数分布，即密度在 $x>0$ 时为 $\tfrac12e^{-x/2}$，其余处为零。求
 \[
  E(3X_1-X_2+2X_3)=\underline{\hspace{30mm}}.
 \]
 \vspace{3mm}
-\q{6}{切比雪夫不等式}设 $X\sim B(10,0.2)$，用切比雪夫不等式估计 $P(|X-2|>4)$，所得上界为\enspace\underline{\hspace{24mm}}。
-\sheet{08}{大二上}{概率论}
+\q{6.}设 $X\sim B(10,0.2)$，用切比雪夫不等式估计 $P(|X-2|>4)$，所得上界为\enspace\underline{\hspace{24mm}}。
+\newpage
 \subt{二、 计算与证明}
-\q{1}{随机投针}\fix 平面上有一组间距为 $2a$ 的平行直线。将长为 $2l$ 的针随机投到平面上，设 $0<l\le a$。针的中点到最近直线的距离在 $[0,a]$ 上均匀分布，针与直线的夹角在 $[0,\pi/2]$ 上均匀分布，二者独立。求针与任一平行线相交的概率，以及至少一个端点恰落在某条平行线上的概率。
-\q{2}{交换球}甲袋有两个白球和一个黑球，乙袋有四个白球。每轮从两袋中各自独立、等可能地取一个球，交换后放入对方袋中。求交换 $n$ 轮后黑球在甲袋中的概率 $p_n$，并求 $\lim_{n\to\infty}p_n$。
-\q{3}{分段密度}设随机变量 $X$ 的概率密度为
+\q{1.}平面上有一组间距为 $2a$ 的平行直线。将长为 $2l$ 的针随机投到平面上，设 $0<l\le a$。针的中点到最近直线的距离在 $[0,a]$ 上均匀分布，针与直线的夹角在 $[0,\pi/2]$ 上均匀分布，二者独立。求针与任一平行线相交的概率，以及至少一个端点恰落在某条平行线上的概率。
+\q{2.}甲袋有两个白球和一个黑球，乙袋有四个白球。每轮从两袋中各自独立、等可能地取一个球，交换后放入对方袋中。求交换 $n$ 轮后黑球在甲袋中的概率 $p_n$，并求 $\lim_{n\to\infty}p_n$。
+\q{3.}设随机变量 $X$ 的概率密度为
 \[
  f(x)=\begin{cases}
  A\cos x,&-\pi/2\le x<0,\\
@@ -47,20 +47,20 @@ C.\ $A,B$ 均不发生 & D.\ $A,B$ 不同时发生
  \end{cases}
 \]
 求常数 $A$、分布函数 $F(x)$ 以及 $P(-\pi/4\le X\le1/2)$。
-\q{4}{随机变量的独立性}\fix 设 $\xi,\eta$ 相互独立，概率密度分别为
+\q{4.}设 $\xi,\eta$ 相互独立，概率密度分别为
 \[
  f_\xi(x)=e^{-x}\mathbf1_{\{x>0\}},\qquad
  f_\eta(y)=e^{-y}\mathbf1_{\{y>0\}}.
 \]
 证明 $U=\xi+\eta$ 与 $V=\xi/\eta$ 相互独立。
-\q{5}{对称分布}\fix 设 $X$ 的概率密度满足 $f(x)=f(-x)$，分布函数为 $F$。证明对任意 $h>0$，
+\q{5.}设 $X$ 的概率密度满足 $f(x)=f(-x)$，分布函数为 $F$。证明对任意 $h>0$，
 \[
  F(-h)=1-F(h)=\tfrac12-\int_0^h f(x)\dd x,\qquad
  P(|X|<h)=2F(h)-1.
 \]
-\note{原记右端 $2(1-F(h))$ 对应尾概率 $P(|X|\ge h)$。}
-\q{6}{收敛性}证明若 $\xi_n\xrightarrow{P}\xi$，则 $\xi_n\xrightarrow{\mathcal L}\xi$。
-\q{7}{弱大数定律}设 $\{X_n\}$ 独立同分布，方差 $\sigma^2<\infty$，$Y_n=\sum_{i=1}^nX_i$，数项级数 $\sum_{n=1}^\infty a_n$ 绝对收敛。证明 $\{a_nY_n\}$ 服从弱大数定律，即
+\q{6.}证明若 $\xi_n\xrightarrow{P}\xi$，则 $\xi_n\xrightarrow{\mathcal L}\xi$。
+\q{7.}设 $\{X_n\}$ 独立同分布，方差 $\sigma^2<\infty$，$Y_n=\sum_{i=1}^nX_i$，数项级数 $\sum_{n=1}^\infty a_n$ 绝对收敛。证明 $\{a_nY_n\}$ 服从弱大数定律，即
 \[
  \frac1n\sum_{k=1}^n\bigl(a_kY_k-E(a_kY_k)\bigr)\xrightarrow{P}0.
 \]
+\end{document}
