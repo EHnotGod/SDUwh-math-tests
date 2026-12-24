@@ -1,0 +1,194 @@
+\input{tex/preamble}
+\newcommand{\choice}[4]{\par\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+A.\ #1 & B.\ #2 & C.\ #3 & D.\ #4
+\end{tabular*}\par}
+\newcommand{\tf}[2]{\q{#1.}#2\hfill （\quad ）\par\medskip}
+\tikzset{v/.style={circle,draw,minimum size=6mm,inner sep=1pt,font=\small},
+w/.style={midway,fill=white,inner sep=1pt,font=\small}}
+\newcommand{\lp}{\[
+\begin{aligned}
+\max\quad &z=2x_1+4x_2\\
+\text{s.t.}\quad &2x_1+x_2\le4,\\
+&3x_1+4x_2\le12,\\
+&x_1,x_2\ge0.
+\end{aligned}
+\]}
+\begin{document}
+\paper{大三上\quad 运筹学}
+\subt{一、判断题（每题 1 分，共 10 分）}
+\tf{1}{单纯形法是一种用于求解线性规划问题的迭代算法。}
+\tf{2}{单纯形法是一个多项式时间的算法。}
+\tf{3}{如果一个问题是 P 问题，那么该问题一定是 NP 问题。}
+\tf{4}{所有的线性规划问题都有对应的对偶问题。}
+\tf{5}{对偶单纯形法先找离基变量，再找进基变量。这与经典单纯形法的顺序恰好相反。}
+\tf{6}{动态规划一般用于求解最优化问题。}
+\tf{7}{单纯形法是一种高效求解整数规划问题的方法。}
+\tf{8}{指派问题是 NP 难问题，不存在多项式时间算法。}
+\tf{9}{在运输问题中，如果供应量和需求量平衡，解一定不存在。}
+\tf{10}{旅行商问题（TSP）不可以用枚举法、动态规划等方法求解。}
+\bigskip
+\subt{二、单项选择题（每题 1 分，共 10 分）}
+\q{1.}下列算法中有几个用于求解图的最短路径问题？（\quad ）
+\par
+（1）Dijkstra 算法\quad （2）Prim 算法\quad （3）Floyd 算法\quad （4）Kruskal 算法
+\choice{1}{2}{3}{4}
+\newpage
+\q{2.}下图的最小生成树的总权重是（\quad ）。
+\begin{center}
+\begin{tikzpicture}[x=2.25cm,y=.86cm]
+\foreach \i/\x/\y in {0/0/2,1/-1/1,2/1/1,3/-1/-1,4/1/-1,5/0/-2,6/0/0}
+\node[v] (\i) at (\x,\y) {\i};
+\foreach \a/\b/\c in {0/6/1,0/1/2,1/6/3,1/3/4,3/6/5,6/4/6,2/4/7,0/2/8,2/6/9,6/5/10,5/4/11,3/5/12}
+\draw (\a)--node[w]{\c}(\b);
+\end{tikzpicture}
+\end{center}
+\choice{21}{30}{34}{35}
+\q{3.}求最小生成树的 Prim 算法和 Kruskal 算法都基于（\quad ）思想。
+\choice{分治}{穷举}{贪心}{回溯}
+\q{4.}下图所示网络从 $s$ 到 $t$ 的最大流量为（\quad ）。
+\begin{center}
+\begin{tikzpicture}[x=2cm,y=1.64cm,>=stealth,semithick]
+\foreach \i/\x/\y in {s/0/0,A/1/1,C/1/0,E/.85/-1,B/3/1,D/3/0,F/2.35/-1,G/4/-1,t/5/0}
+\node[v] (\i) at (\x,\y) {$\i$};
+\foreach \a/\b/\c in {s/A/50,s/C/38,s/E/37,A/B/55,A/C/5,D/A/15,B/D/5,B/t/68,C/D/15,C/F/25,D/t/20,E/C/10,E/F/20,F/D/10,F/t/30,F/G/20,G/t/14}
+\draw[->] (\a)--node[w]{\c}(\b);
+\end{tikzpicture}
+\end{center}
+\choice{104}{110}{132}{125}
+\q{5.}在 AOE 网中，什么是关键路径？（\quad ）
+\par A. 最短回路\hfill B. 最长回路\hspace*{.29\linewidth}
+\par C. 从第一个事件到最后一个事件的最短路径
+\par D. 从第一个事件到最后一个事件的最长路径
+\q{6.}下图所示 AOE 网的关键路径为（\quad ）。
+\begin{center}
+\begin{tikzpicture}[x=2.55cm,y=1.45cm,>=stealth,semithick]
+\foreach \i/\x/\y in {1/0/1,2/1/1,3/0/0,4/1/0,5/2/1,6/2/0,7/2/-1,8/3/0,9/3/1}
+\node[v] (\i) at (\x,\y) {$V_{\i}$};
+\foreach \a/\b/\c in {1/2/4,1/3/1,2/4/3,3/4/2,4/5/2,4/6/4,4/7/5,6/5/6,6/8/2,7/8/1,5/9/3,8/9/4}
+\draw[->] (\a)--node[w]{\c}(\b);
+\end{tikzpicture}
+\end{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+A. $V_3-V_4-V_5-V_9$ & B. $V_1-V_3-V_4-V_6-V_8-V_9$\\
+C. $V_4-V_6-V_5-V_9$ & D. $V_1-V_2-V_4-V_6-V_5-V_9$
+\end{tabular*}
+\newpage
+\q{7.}某商业公司计划开办 5 家新商店，由 5 家建筑公司分别承建，每家公司承建一家。建筑公司 $A_i$ 对商店 $B_j$ 的报价如下表所示（单位为万元）。总建造费用最少为（\quad ）万元。
+\begin{center}
+\begin{tabular}{c|rrrrr}
+ & $B_1$ & $B_2$ & $B_3$ & $B_4$ & $B_5$\\\hline
+$A_1$&3&4&5&6&12\\
+$A_2$&7&9&17&14&10\\
+$A_3$&6&9&12&8&7\\
+$A_4$&6&7&14&6&10\\
+$A_5$&6&9&12&10&6
+\end{tabular}
+\end{center}
+\choice{32}{34}{33}{31}
+\q{8.}使用 Dijkstra 算法求下图中从顶点 1 到其余各顶点的最短路径。数组 \texttt{dist} 依次存放从顶点 1 到顶点 2、3、4、5 的当前距离。确定第二个非源顶点的最短路径并更新距离后，\texttt{dist} 的内容为（\quad ）。
+\begin{center}
+\begin{tikzpicture}[x=1.85cm,y=1.35cm,>=stealth,semithick]
+\foreach \i/\x/\y in {1/0/1.55,2/1.8/.1,3/1/-1.5,4/-1/-1.5,5/-1.8/.1}
+\node[v] (\i) at (\x,\y) {\i};
+\foreach \a/\b/\c/\pos in {1/5/6/.5,1/2/26/.5,1/3/3/.28,5/2/15/.3,5/4/8/.5,5/3/6/.33,4/2/1/.16,4/3/6/.5,3/2/22/.5}
+\draw[->] (\a)--node[w,pos=\pos]{\c}(\b);
+\end{tikzpicture}
+\end{center}
+\choice{26，3，14，6}{25，3，14，6}{21，3，14，6}{15，3，14，6}
+\q{9.}以下是 CVXPY 中求和函数 \texttt{sum} 的用例。下列说法错误的是（\quad ）。
+{\small\linespread{1}\selectfont
+\begin{verbatim}
+import cvxpy as cp
+import numpy as np
+
+X = cp.Variable((5, 4))
+y1 = cp.sum(X)
+y2 = cp.sum(X, axis=0, keepdims=True)
+y3 = cp.sum(X, axis=0)
+y4 = cp.sum(X, axis=1)
+print(y1.shape)
+print(y2.shape)
+print(y3.shape)
+print(y4.shape)
+\end{verbatim}
+}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+A. 第 1 行输出为 \texttt{()} & B. 第 2 行输出为 \texttt{(1, 4)}\\
+C. 第 3 行输出为 \texttt{(1, 4)} & D. 第 4 行输出为 \texttt{(5,)}
+\end{tabular*}
+\q{10.}以下哪个算法常用于求解最大流问题？（\quad ）
+\choice{Dijkstra}{Kruskal}{Ford--Fulkerson}{Floyd--Warshall}
+\newpage
+\subt{三、编程题（5 分）}
+\q{1.}有 $n$ 个城市，编号为 $1$ 至 $n$。为了促进城市间的发展，政府希望利用已有的河流，构建一个连接所有城市的水上交通网络。考虑到成本，网络最多只能包含 $n-1$ 条河流。
+\par
+每条河流连接两个城市，沿岸有一定数量的受益人口。请编写程序，在连通所有城市的前提下，使所选河流的受益人口数之和最大。假设已有河流能够连通所有城市。
+\par\bigskip
+\textbf{输入格式}
+\par
+第一行包含两个整数 $n,m$，分别表示城市数和现有河流数。
+\par
+接下来 $m$ 行，每行包含三个整数 $a,b,c$，表示城市 $a$ 和城市 $b$ 之间有一条河流，受益人口数为 $c$。
+\par\bigskip
+\textbf{输出格式}
+\par 输出一个整数，表示最大受益人口总数。
+\par\bigskip
+\begin{minipage}[t]{.45\linewidth}
+\textbf{输入样例}
+\begin{verbatim}
+6 9
+1 2 1
+1 3 2
+2 3 6
+2 4 11
+3 4 9
+3 5 13
+4 5 7
+4 6 3
+5 6 4
+\end{verbatim}
+\end{minipage}
+\begin{minipage}[t]{.45\linewidth}
+\textbf{输出样例}
+\begin{verbatim}
+39
+\end{verbatim}
+\end{minipage}
+\par\bigskip
+代码长度限制 16 KB，时间限制 5000 ms，内存限制 512 MB，栈限制 8192 KB。
+\newpage
+\subt{四、解答题（75 分）}
+\q{1.}（30 分）考虑下列线性规划问题。
+\lp
+（1）写出该线性规划问题的标准形。
+\par
+（2）用单纯形法求解时，第一步的进基变量和出基变量分别是什么？判断的标准是什么？
+\par
+（3）什么是对偶单纯形法？
+\q{2.}（30 分）
+\par
+（1）写出下列线性规划问题的对偶问题。
+\lp
+（2）给出无向图上最大独立集问题的整数规划模型，并写出该模型的线性松弛问题的对偶模型。
+\q{3.}（15 分）MobileCo 公司计划投入 1500 万美元，在 7 个候选地点中选择若干处建造发射台，使 15 个相邻社区中得到覆盖的人口尽可能多。各发射台的覆盖范围和建造费用如下表所示。
+\begin{center}
+\begin{tabular}{c|c|c}
+发射台 & 覆盖社区 & 建造费用（百万美元）\\\hline
+1&1，2&3.6\\
+2&2，3，5&2.3\\
+3&1，7，9，10&4.1\\
+4&4，6，8，9&3.15\\
+5&6，7，9，11&2.8\\
+6&5，7，10，12，14&2.65\\
+7&12，13，14，15&3.1
+\end{tabular}
+\par\medskip
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{c|*{15}{r}}
+社区 &1&2&3&4&5&6&7&8&9&10&11&12&13&14&15\\\hline
+人口（千人）&4&3&10&14&6&7&9&10&13&11&6&12&7&5&16
+\end{tabular}}
+\end{center}
+同一社区的人口只计一次。确定应建造哪些发射台，给出数学模型和求解结果。
+\end{document}
