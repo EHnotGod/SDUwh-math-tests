@@ -1,10 +1,16 @@
 \input{tex/preamble}
 \begin{document}
 \paper{大二下\quad 实变函数}
-{\small 教材题号暂按手稿保留，待核对《实变函数与泛函分析概要》第 5 版第 1 册。}
 \subt{一、（20 分）}
-\q{1.}教材第 34 页第 22 题。
-\q{2.}（1）教材第 34 页第 30 题。
+\q{1.}设 $F_1,F_2$ 是 $\mathbb R^n$ 中的两个闭集，且 $F_1\cap F_2=\varnothing$。证明存在开集 $G_1,G_2$，使得
+\[
+F_1\subseteq G_1,\qquad F_2\subseteq G_2,\qquad G_1\cap G_2=\varnothing.
+\]
+\q{2.}（1）设 $f$ 是 $[0,1]$ 上的实函数。若存在常数 $C$，使得对任意正整数 $n$ 及 $[0,1]$ 中任意 $n$ 个互不相同的点 $x_1,\ldots,x_n$，均有
+\[
+\left|f(x_1)+f(x_2)+\cdots+f(x_n)\right|\le C,
+\]
+证明集合 $\{x\in[0,1]:f(x)\ne0\}$ 至多可列。
 \par
 （2）设 $E\subset\mathbb R$。若存在常数 $a>0$，使得对任意两个不同的点 $x,y\in E$ 均有 $|x-y|>a$，证明 $E$ 至多可列。
 \bigskip
@@ -22,16 +28,35 @@ m(A_1)=m^*(A_2)<+\infty.
 m(A\cup B)=m^*(A)+m^*(B)<+\infty.
 \]
 证明 $A$ 和 $B$ 均可测。
-\q{2.}教材第 78 页第 18 题。
-\q{3.}证明教材第 43 页定理 2.3（iii）中的第一个公式。
+\q{2.}设 $A_1,\ldots,A_n$ 是 $[0,1]$ 中的 $n$ 个可测集，且 $\displaystyle\sum_{k=1}^n m(A_k)>n-1$。证明
+\[
+m\left(\bigcap_{k=1}^n A_k\right)>0.
+\]
+\q{3.}设 $E$ 为有界点集，$E=\displaystyle\bigcup_{k=1}^{\infty}E_k$。证明
+\[
+m^*(E)\le\sum_{k=1}^{\infty}m^*(E_k).
+\]
 \newpage
 \subt{三、（30 分）}
-\q{1.}教材第 101 页第 6 题。
-\q{2.}教材第 102 页第 20 题。
-\q{3.}教材第 182 页第 5 题。
+\q{1.}设 $E$ 是 $[0,1]$ 中的一个不可测集，令
+\[
+f(x)=\begin{cases}
+x,&x\in E,\\
+-x,&x\in[0,1]\setminus E.
+\end{cases}
+\]
+问 $f(x)$ 在 $[0,1]$ 上是否可测？$|f(x)|$ 是否可测？
+\q{2.}设 $m(E)<\infty$，$E$ 上几乎处处有限的可测函数列 $\{f_n\}$ 和 $\{g_n\}$ 分别依测度收敛于 $f$ 和 $g$。证明 $\{f_ng_n\}$ 在 $E$ 上依测度收敛于 $fg$。
+\q{3.}设 $E_1,\ldots,E_n$ 为 $[0,1]$ 的可测子集，$p$ 为不超过 $n$ 的正整数。若 $[0,1]$ 中每一点至少属于其中的 $p$ 个集合，证明至少有一个 $E_k$ 满足
+\[
+m(E_k)\ge\frac pn.
+\]
 \bigskip
 \subt{四、（20 分）}
-\q{1.}教材第 183 页第 15 题。
+\q{1.}求极限
+\[
+\lim_{n\to\infty}(R)\int_0^1\frac{n\sqrt{x}}{1+n^2x^2}\sin^5(nx)\dd x.
+\]
 \q{2.}（1）设 $f_n$ 与 $f$ 均为可测集 $E$ 上的非负可积函数，$f_n$ 在 $E$ 上依测度收敛于 $f$，且
 \[
 \lim_{n\to\infty}\int_E f_n(x)\dd m=\int_E f(x)\dd m.
