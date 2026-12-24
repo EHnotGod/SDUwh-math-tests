@@ -1,0 +1,59 @@
+\input{tex/preamble}
+\begin{document}
+\paper{大二下\quad 数理统计}
+\newcommand{\opts}[4]{\par\noindent
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+A.\ $#1$ & B.\ $#2$ & C.\ $#3$ & D.\ $#4$
+\end{tabular*}\par}
+\newcommand{\blank}{\underline{\hspace{26mm}}}
+\subt{一、选择题}
+\q{1.}一般而言，矩估计和极大似然估计在存在时是否一定唯一？按上述顺序选择（\quad）。
+\opts{\text{是，是}}{\text{是，否}}{\text{否，是}}{\text{否，否}}
+\q{2.}设 $X_1,X_2$ 为来自总体 $N(0,\sigma^2)$ 的简单随机样本，$\sigma>0$。若 $a|X_1-X_2|$ 是 $\sigma$ 的无偏估计量，则 $a$ 为（\quad）。
+\opts{\dfrac{\sqrt{\pi}}{2}}{\sqrt{\pi}}{\sqrt{2\pi}}{\dfrac{\sqrt{2\pi}}{2}}
+\q{3.}设总体 $X\sim B(m,\theta)$，$X_1,\ldots,X_n$ 为该总体的简单随机样本，$\bar X$ 为样本均值，则 $\displaystyle E\!\left[\sum_{i=1}^n(X_i-\bar X)^2\right]$ 为（\quad）。
+\opts{nm\theta}{(n-1)m\theta}{nm\theta(1-\theta)}{(n-1)m\theta(1-\theta)}
+\q{4.}若 $X\sim t(n)$，$n>1$，则 $1/X^2$ 服从的分布为（\quad）。
+\opts{\chi^2(n)}{\chi^2(n-1)}{F(n,1)}{F(1,n)}
+\q{5.}设 $X_1,\ldots,X_n$ 为来自下列密度所确定总体的简单随机样本，
+\[
+ f(x)=\begin{cases}1-|x|,&-1\le x\le1,\\0,&\text{其他}.\end{cases}
+\]
+当 $n\to\infty$ 时，$\displaystyle\frac1n\sum_{i=1}^n X_i^2$ 依概率收敛于（\quad）。
+\opts{\tfrac1{12}}{\tfrac16}{\tfrac13}{\tfrac12}
+\subt{二、填空题}
+\q{1.}设 $\widehat F_n$ 为来自分布函数 $F$ 的简单随机样本的经验分布函数。固定 $x$，令 $p=F(x)\in(0,1)$，则 $P\{\widehat F_n(x)=k/n\}=$\blank，$k=0,1,\ldots,n$。
+\q{2.}设 $X_1,\ldots,X_n$ 为来自 $N(\mu,1)$ 的简单随机样本，$n\ge2$。若 $S^{*2}=\dfrac1{n-1}\sum_{i=1}^n(X_i-\bar X)^2$，则 $\operatorname{Var}(S^{*2})=$\blank。
+\q{3.}检验 $H_0:\theta=\theta_0$ 时，若 $T>c$ 则拒绝，若 $T<c$ 则不拒绝，若 $T=c$ 则以概率 $r$ 拒绝。要使第一类错误概率恰为 $\alpha$，应满足等式\underline{\hspace{63mm}}。
+\q{4.}在极大似然估计渐近正态性的正则条件下，设 $\hat\theta_n$ 为一维参数的极大似然估计量，$I(\theta_0)$ 为单个观测的 Fisher 信息量。真值为 $\theta_0$ 时，$\sqrt n(\hat\theta_n-\theta_0)$ 的极限分布为\blank。
+\q{5.}从 $N(\theta,4)$ 中抽取容量为 $n$ 的简单随机样本。要使 $[\bar X-1,\bar X+1]$ 的置信度至少为 $1-\alpha$，$n$ 至少为\blank（用标准正态分位数表示）。
+\newpage
+\subt{三、计算与证明}
+\q{1.}设 $X_1,\ldots,X_n$ 是来自均匀分布 $U(\theta,a\theta)$ 的简单随机样本，其中 $a>1$ 为已知常数，$\theta>0$ 未知，$n\ge2$。记
+\[
+X_{(1)}=\min_{1\le i\le n}X_i,\qquad X_{(n)}=\max_{1\le i\le n}X_i.
+\]
+取总体密度在区间 $[\theta,a\theta]$ 的两个端点处与区间内部相同。
+\par\medskip
+（1）求 $\theta$ 的极大似然估计量，判断其是否无偏。若有偏，将其乘以常数修正为无偏估计量 $\hat\theta_1$。
+\par\medskip
+（2）证明 $(X_{(1)},X_{(n)})$ 是 $\theta$ 的充分统计量，并判断其是否完备。
+\par\medskip
+（3）令 $\hat\theta_2=a(\hat\theta_1+1)$。判断 $\hat\theta_2$ 是否为 $a(\theta+1)$ 的一致最小方差无偏估计量，并说明理由。能否直接用通常的克拉美–罗下界判定其有效性？
+\vspace{9mm}
+\q{2.}设 $X_1,\ldots,X_m$ 与 $Y_1,\ldots,Y_n$ 为两组相互独立的简单随机样本，分别来自速率参数为 $\lambda_1$ 和 $\lambda_2$ 的指数分布。记
+\[
+ T=\frac{\displaystyle\sum_{i=1}^m X_i}
+ {\displaystyle\sum_{j=1}^n Y_j},\qquad \lambda_1,\lambda_2>0.
+\]
+\par\medskip
+（1）求 $\dfrac nm T$ 的概率密度。
+\par\medskip
+（2）对假设
+\[
+H_0:\lambda_1=\lambda_2,\qquad H_1:\lambda_1\ne\lambda_2,
+\]
+构造显著性水平为 $\alpha$ 的似然比检验，写出拒绝域及确定临界值的条件。
+\par\medskip
+（3）用枢轴量法求 $\lambda_1/\lambda_2$ 的置信度为 $1-\alpha$ 的置信区间。
+\end{document}

@@ -6,15 +6,18 @@
 
 从大一到大四，这里收录的都是 **23 级** 考过的题。每次考完，EH 都趁记忆还没消散，把题默写下来。
 
-## 已解封 · 五卷
+## 已解封 · 八卷
 
 |课程|试卷|原图|源码|
 |---|---|---|---|
 |大一上-数学分析|[PDF](pdf/大一上-数学分析.pdf)|[照片](originals/01-大一上-数学分析.jpg)|[TeX](tex/01.tex)|
 |大一上-高等代数|[PDF](pdf/大一上-高等代数.pdf)|[照片](originals/02-大一上-高等代数.jpg)|[TeX](tex/02.tex)|
 |大一上-解析几何|[PDF](pdf/大一上-解析几何.pdf)|[照片](originals/03-大一上-解析几何.jpg)|[TeX](tex/03.tex)|
+|大一下-数学分析|[PDF](pdf/大一下-数学分析.pdf)|[照片](originals/06-大一下-数学分析.jpg)|[TeX](tex/06.tex)|
+|大一下-高等代数|[PDF](pdf/大一下-高等代数.pdf)|[照片](originals/07-大一下-高等代数.jpg)|[TeX](tex/07.tex)|
 |大二上-数学分析|[PDF](pdf/大二上-数学分析.pdf)|[照片](originals/04-大二上-数学分析.jpg)|[TeX](tex/04.tex)|
 |大二上-概率论|[PDF](pdf/大二上-概率论.pdf)|[照片](originals/05-大二上-概率论.jpg)|[TeX](tex/05.tex)|
+|大二下-数理统计|[PDF](pdf/大二下-数理统计.pdf)|[照片](originals/08-大二下-数理统计.jpg)|[TeX](tex/08.tex)|
 
 记忆偶有偏差，部分题目经过补拟。考据党请移步[校勘记录](NOTES.md)或[手稿档案](originals/manifest.txt)。
 

@@ -1,0 +1,74 @@
+\input{tex/preamble}
+\begin{document}
+\paper{大一下\quad 数学分析}
+\subt{一、}
+\q{1.}求极限
+\[
+\lim_{x\to0^+}\frac{\displaystyle\int_0^{x^2}t^{3/2}\dd t}
+{\displaystyle\int_0^x t(t-\sin t)\dd t}.
+\]
+\q{2.}计算广义积分 $\displaystyle\int_1^{+\infty}\frac{\ln x}{x^2}\dd x$。
+\q{3.}求函数
+\[
+f(x,y)=\frac{x^4+y^4-x^2-y^2}{x^2+y^2}
+\]
+在 $(0,0)$ 处的两个累次极限和二重极限。
+\q{4.}设 $\varphi$ 与 $f$ 分别为可微的一元函数和二元函数，$x\ne0$，且
+\[
+z=\frac{1}{x}\varphi(xy)+yf(2x-y,\sin y).
+\]
+求 $\dfrac{\partial z}{\partial x}$ 和 $\dfrac{\partial z}{\partial y}$。
+\q{5.}求函数 $\displaystyle f(x)=\frac{1}{x^2+3x+2}$ 在 $x=1$ 处的泰勒级数展开式。
+\par\bigskip
+\begin{minipage}[c]{.60\linewidth}
+\q{6.}如图，在第一象限内，抛物线 $y=ax^2$（$a>0$）将抛物线 $y=1-x^2$ 与两坐标轴所围的区域分为两部分。若 $S_1=S_2$，求 $a$。
+\end{minipage}\hfill
+\begin{minipage}[c]{.37\linewidth}
+\centering
+\begin{tikzpicture}[scale=3.55]
+\draw[->] (-.12,0)--(1.28,0) node[right]{$x$};
+\draw[->] (0,-.1)--(0,1.24) node[above]{$y$};
+\draw[thick,domain=-.1:1.04,samples=60] plot (\x,{1-\x*\x});
+\draw[thick,domain=0:.61,samples=50] plot (\x,{3*\x*\x});
+\node[below left] at (0,0){$O$};
+\node[left] at (0,1){$1$};
+\node[below] at (1,0){$1$};
+\node at (.2,.63){$S_1$};
+\node at (.56,.25){$S_2$};
+\end{tikzpicture}
+\end{minipage}
+\newpage
+\subt{二、}
+\q{1.}设
+\[
+f(x)=\begin{cases}
+\dfrac{1}{1+e^x},&x<0,\\[4pt]
+xe^{-x^2},&x\ge0.
+\end{cases}
+\]
+求 $\displaystyle\int_1^4 f(x-2)\dd x$。
+\q{2.}求幂级数 $\displaystyle\sum_{n=0}^{\infty}\frac{(n-1)^2}{n+1}x^n$ 的和函数及收敛域。
+\q{3.}设 $\alpha\in\mathbb R$，
+\[
+f(x,y)=\begin{cases}
+\dfrac{1}{x^2+y^2}\,(x^2+y^2)^\alpha,&(x,y)\ne(0,0),\\[4pt]
+0,&(x,y)=(0,0).
+\end{cases}
+\]
+问 $\alpha$ 取何值时，$f$ 在原点可微？
+\bigskip
+\subt{三、}
+\q{1.}已知 $\displaystyle\lim_{n\to\infty}\frac{n^n}{3!\,n!}u_n=1$，判断级数 $\displaystyle\sum_{n=1}^{\infty}u_n$ 的敛散性。
+\q{2.}设 $\alpha>0$，判断函数项级数
+\[
+\sum_{n=1}^{\infty}x^\alpha e^{-nx}
+\]
+在 $(0,+\infty)$ 上的敛散性，并证明当 $0<\alpha\le1$ 时该级数不一致收敛，当 $\alpha>1$ 时一致收敛。
+\q{3.}设 $p\in\mathbb R$，讨论广义积分 $\displaystyle\int_1^{+\infty}\frac{\sin x}{x^p}\dd x$ 的敛散性。
+\bigskip
+\subt{四、}讨论下列无穷级数的敛散性。
+\[
+\sqrt{2-\sqrt2}+\sqrt{2-\sqrt{2+\sqrt2}}
++\sqrt{2-\sqrt{2+\sqrt{2+\sqrt2}}}+\cdots
+\]
+\end{document}
