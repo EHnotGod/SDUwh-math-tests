@@ -1,0 +1,52 @@
+﻿\documentclass[12pt,a4paper]{article}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+\linespread{1.23}
+\usepackage[margin=23mm,top=22mm,bottom=23mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,tikz,fancyhdr}
+\definecolor{sea}{HTML}{006966}
+\definecolor{ink}{HTML}{183449}
+\definecolor{rust}{HTML}{A04424}
+\usepackage[colorlinks,linkcolor=sea,urlcolor=sea,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={SDUwh math tests | 五科试题回忆整理}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{sea}\sffamily SDUwh math tests\quad / \quad 手写回忆整理}
+\fancyfoot[R]{\hyperlink{home}{目录}\quad\textcolor{ink}{\thepage}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\raggedbottom
+\newcommand{\sheet}[3]{\clearpage\pdfbookmark[1]{#2 · #3}{s#1}
+{\color{sea}\sffamily\bfseries #1\quad / \quad #2}\hfill{\LARGE\bfseries\color{ink}#3}\par
+{\color{sea}\hrule height 1.1pt}\medskip}
+\newcommand{\q}[2]{\par\medskip{\bfseries\color{sea}#1\quad #2}\quad\ignorespaces}
+\newcommand{\subt}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\fix}{\textcolor{rust}{\small〔补拟〕}}
+\newcommand{\note}[1]{\par{\small\color{ink}\textbf{校记}\enspace #1\par}}
+\newcommand{\entry}[3]{\par\medskip\hyperlink{s#1.1}{\large\bfseries #1\quad #2}\hfill #3\par\smallskip{\color{sea!35}\hrule}}
+\newcommand{\dd}{\,\mathrm d}
+\begin{document}
+\hypertarget{home}{}\pdfbookmark[0]{五科目录}{contents}
+{\Large\sffamily\color{sea}SDUwh math tests}\par\vspace{7mm}
+{\Huge\bfseries\color{ink}数学试题回忆整理}\par\bigskip
+山东大学（威海）\quad / \quad 大一上学期与大二上学期\par
+\vspace{6mm}
+\entry{01}{大一上 · 数学分析}{极限、微分与积分、中值定理}
+\entry{02}{大一上 · 高等代数}{多项式与行列式}
+\entry{03}{大一上 · 高等代数}{向量组、方程组与矩阵}
+\entry{04}{大一上 · 解析几何}{向量、直线与平面}
+\entry{05}{大一上 · 解析几何}{曲面与坐标变换}
+\entry{06}{大二上 · 数学分析}{多重积分、流量与极限}
+\entry{07}{大二上 · 概率论}{选择与填空}
+\entry{08}{大二上 · 概率论}{计算与证明}
+\vspace{6mm}
+\subt{阅读说明}
+全册依据五张手写回忆照片整理。点击上方条目可进入对应试题，点击页脚可返回。各科沿用照片中的题号，跨页连续编号。高等代数保留照片所记分值。
+\par
+\fix 表示题目缺少关键条件、数据存疑或原式有矛盾。校记说明取舍。常规记号、积分微元和连续性等基础假设已随题补齐。网络资料用于核对相似题型，未能核实原卷。原图、文件名对照及参考链接随项目保存。
+\input{tex/01}
+\input{tex/02}
+\input{tex/03}
+\input{tex/04}
+\input{tex/05}
+\end{document}
+
