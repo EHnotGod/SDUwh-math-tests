@@ -1,0 +1,45 @@
+\input{tex/preamble}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={山东大学（威海）2023 级数学试卷合集},pdfauthor={EH}}
+\newcommand{\term}[1]{\par\bigskip{\large\bfseries #1}\par\smallskip}
+\newcommand{\entry}[2]{\par\hyperlink{exam#1.1}{\hspace{1em}#2\dotfill\pageref*{start#1}}\par}
+\newcommand{\exam}[2]{%
+  \clearpage
+  \pdfbookmark[1]{#2}{exam#1}\label{start#1}%
+  \begingroup\input{build/exam#1.tex}\clearpage\endgroup}
+\begin{document}
+\pdfbookmark[0]{目录}{index}
+\thispagestyle{empty}
+\begin{center}
+{\LARGE\bfseries 数学试卷合集}\par\medskip
+山东大学（威海）\quad 2023 级本科生\quad 整理：EH
+\end{center}
+\medskip\hrule
+\term{大一上学期}
+\entry{01}{数学分析}
+\entry{02}{高等代数}
+\entry{03}{解析几何}
+\term{大一下学期}
+\entry{06}{数学分析}
+\entry{07}{高等代数}
+\term{大二上学期}
+\entry{04}{数学分析}
+\entry{05}{概率论}
+\term{大二下学期}
+\entry{08}{数理统计}
+\entry{09}{实变函数}
+\term{大三上学期}
+\entry{10}{运筹学}
+\vfill
+{\small 本合集据考后默写及作答记录整理，部分题目经校订或补拟。点击科目可跳转。}
+\exam{01}{大一上 · 数学分析}
+\exam{02}{大一上 · 高等代数}
+\exam{03}{大一上 · 解析几何}
+\exam{06}{大一下 · 数学分析}
+\exam{07}{大一下 · 高等代数}
+\exam{04}{大二上 · 数学分析}
+\exam{05}{大二上 · 概率论}
+\exam{08}{大二下 · 数理统计}
+\exam{09}{大二下 · 实变函数}
+\exam{10}{大三上 · 运筹学}
+\end{document}

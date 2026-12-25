@@ -8,6 +8,8 @@
 
 ## 已解封 · 十卷
 
+**[十卷合集 PDF（含可点击目录）](SDUwh%20math%20tests.pdf)**
+
 |课程|试卷|原件|源码|
 |---|---|---|---|
 |大一上-数学分析|[PDF](pdf/大一上-数学分析.pdf)|[照片](originals/01-大一上-数学分析.jpg)|[TeX](tex/01.tex)|
@@ -23,4 +25,4 @@
 
 记忆偶有偏差，部分题目经过补拟。考据党请移步[校勘记录](NOTES.md)或[手稿档案](originals/manifest.txt)。
 
-装好 XeLaTeX，在项目根目录用 PowerShell 运行 `./build.ps1`，即可重铸全部试卷。
+装好 XeLaTeX，在项目根目录用 PowerShell 运行 `./build.ps1` 重铸单卷，运行 `./collection.ps1` 生成合集。
